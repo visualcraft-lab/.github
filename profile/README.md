@@ -41,8 +41,8 @@ Zero-dependency Android APK/AAB and WebView wrapper manifest validators (`applic
 | --- | --- | --- | --- | --- |
 | **Rust** | `apk-manifest-lint` | [docs.rs](https://docs.rs/apk-manifest-lint/latest/apk_manifest_lint/) · [crates.io](https://crates.io/crates/apk-manifest-lint) | [apk-manifest-lint-rs](https://github.com/visualcraft-lab/apk-manifest-lint-rs) | [deps.dev](https://deps.dev/cargo/apk-manifest-lint) |
 | **Clojure** | `net.clojars.visualcraft/apk-manifest-lint` | [Clojars](https://clojars.org/net.clojars.visualcraft/apk-manifest-lint) | [apk-manifest-lint-clj](https://github.com/visualcraft-lab/apk-manifest-lint-clj) | — |
-| **D (DUB)** | `apk-manifest-lint` | — (source ready) | [apk-manifest-lint-d](https://github.com/visualcraft-lab/apk-manifest-lint-d) | — |
-| **Lua** | `apk-manifest-lint` | — (source ready) | [apk-manifest-lint-lua](https://github.com/visualcraft-lab/apk-manifest-lint-lua) | — |
+| **D (DUB)** | `apk-manifest-lint` | [code.dlang.org](https://code.dlang.org/packages/apk-manifest-lint) | [apk-manifest-lint-d](https://github.com/visualcraft-lab/apk-manifest-lint-d) | — |
+| **Lua** | `apk-manifest-lint` | [LuaRocks](https://luarocks.org/modules/wittezc/apk-manifest-lint) | [apk-manifest-lint-lua](https://github.com/visualcraft-lab/apk-manifest-lint-lua) | — |
 
 ## Online References
 
